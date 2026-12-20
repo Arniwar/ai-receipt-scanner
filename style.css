@@ -1,0 +1,20 @@
+body, gradio-app {background:var(--background-fill-secondary)!important}
+.gradio-container {width:100%!important;max-width:1060px!important;margin:auto;padding:20px!important}
+.mast,.ledger>div {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mast {justify-content:space-between;margin:8px 0 12px}
+.mast h1 {font-size:clamp(25px,4vw,34px);letter-spacing:-.04em;margin:0}
+.mast p {color:var(--body-text-color);margin:5px 0}
+.mast span,.ledger a {background:#d7f6ef;color:#075e55!important;padding:8px 14px;border-radius:20px;font-weight:600;font-size:14px;text-decoration:none}
+.row:has(#amount) > .column,.ledger {background:var(--background-fill-primary);border:1px solid var(--border-color-primary);padding:20px!important;border-radius:18px;box-shadow:0 3px 12px #11224406}
+#amount input,#amount textarea,.ledger strong {font-size:23px;font-weight:700;font-variant-numeric:tabular-nums}
+.ledger h2 {font-size:18px;margin:0 auto 0 0}
+.ledger table {width:100%;margin-top:12px;border-collapse:collapse}
+.ledger td {padding:10px 0;border-top:1px solid var(--border-color-primary);overflow-wrap:anywhere}
+.ledger td+td {text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.gradio-container,.row:has(#amount) > .column,.ledger {padding:12px!important}.ledger h2{width:100%}}
+.gradio-container main {padding:0!important}
+.gradio-container button.primary {background:#0f766e!important;color:white!important}
+.gradio-container .block span[data-testid="block-info"] {color:inherit}
+.ledger table,.ledger tbody,.ledger tr,.ledger table td {border:0!important}
+.ledger table td {border-top:1px solid var(--border-color-primary)!important}
+@media(max-width:600px){.mast span{display:none}.gradio-container main.fillable{padding:0!important}}
